@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Packaging and build output
+*.egg-info/
+build/
+dist/
+
+# Test and tool caches
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
